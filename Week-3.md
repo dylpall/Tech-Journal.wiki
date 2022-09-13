@@ -1,3 +1,5 @@
+## 
+
 Main Hardware Component Categories:  
 1. Central Processing Unit (CPU)  
 2. Main memory  

@@ -1,4 +1,4 @@
-## 
+### Glossary
 
 Main Hardware Component Categories:  
 1. Central Processing Unit (CPU)  

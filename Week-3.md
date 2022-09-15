@@ -1,4 +1,11 @@
-### Glossary
+### How to Access The Online Textbook:  
+1. Go to [Champlain Library](https://login.cobalt.champlain.edu/login?qurl=https://learning.oreilly.com%2flibrary%2fview%2fcomptia-a-complete%2f9781119862918%2f)  
+2. Login  
+3. Search for "Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition"  
+4. When asked to login, select _Institution not listed?_  
+5. If you have not created an account, create one with your school email. If you've created an account, login.  
+6. You should have access to the textbook now.
+# Glossary
 
 Main Hardware Component Categories:  
 1. Central Processing Unit (CPU)  

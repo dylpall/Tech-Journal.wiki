@@ -66,3 +66,59 @@ There will be a lot of I/O requests for a single disk. The worst performance is 
 **SCAN Scheduling** - The disk arm starts at one end of the disk, and moves toward the other end, servicing requests until it gets to the other end of the disk, where the head movement is reversed and servicing continues.  
 **Circular Scan** - also known as a C-scan, when the head moves from one end of the disk to the other taking requests along the way. Once it reaches the other end however, it instantly returns to the start of the disk without taking requests on the way back.
 **Circular Look** - or a C-look, an arm that only goes to the last request in each direction, then reversing the direction immediately without going to the end of the disk first.
+
+# Storage Devices Overview
+Holds data; keeping photos, videos, PDFs, word processing documents, spreadsheets. Most data is stored on optical media, flash media, and magnetic media such as hard drives. Data can also be stored inside the "cloud." Meaning some storage is provided through the internet, like Amazon, Google, Microsoft, etc.
+
+# Hard Drive Overview
+Hard drives store more data than flash drives and move data faster than tape drives. Hard drives can be mounted inside the computer case or externally with a USB. Nowadays hard drives can get up into the Terabyte sizes, but hard drives are always being updated. Hard drives come in all shapes and sizes.  
+
+# SSD Overview
+SSDs, or solid state drive, use DRAM (old) or nonvolatile flash memory (new). SSDs eliminate the difficult part of hard drive malfunctioning: moving parts. SSDs usually use flash memory which can be low heat producing, reliable, quiet, secure, long-lasting, and fast.  
+SSDs are found in every device, cell phone, desktops, laptops, etc.  
+SSDs are used in multiple areas like:  
+* Medical - CRT/MRI image storage, monitoring equipment, portable devices
+* IT - video surveillance, wireless base stations, security appliances
+* Industrial - robotic systems, test equipment, manufacturing devices
+* Automotive - diagnostics, store safety information, store travel statistics
+A difference between mechanical hard drives and SSDs is how the data is actually written. For a SSD to write data, it may have to erase some data, move data, then write the information to memory.
+
+**Write amplification** - the minimum amount of memory storage space affected by a write request.  
+**Wear leveling** - a technique used to erase and write data using all of the memory blocks instead of the same memory blocks repeatedly.  
+
+# Hard Drive Interfaces Overview
+Believe it or not hard drives also have rules to follow.
+* number of heads on the drive
+* what commands the drive responds to
+* cables used with the drive
+* number of data bits transferred at a time  
+
+**MTBF** - mean time between failures, the average number of hours it will take before a drive fails
+**These rules make up what's called: an interface**  
+2 Major hard drive interfaces:  
+**IDE** - integrated drive electronics  
+**EIDE** - enhanced IDE  
+Both are parallel architectures, meaning multiple bits are sent over multiple paths.  
+
+# File Systems
+**Cluster** - smallest amount of space reserved for one file and is made up of specific number of sectors.  
+**Sector** - each track is separated into sectors with the circle divided into smaller parts. Each sector normally holds 512 bytes.  
+**Cylinder** - one corresponding track on all surfaces of a hard drive  
+
+# Fault Tolerance
+Fault tolerance is the ability to continue functioning after a hardware or software failure.
+**Drive array** - using two or more hard drives configured for speed, redundancy, or both.
+**RAID** - redundant array of independent disks, allowing reading from and writing to multiple hard drives for larger storage areas, better performance, and fault tolerance  
+
+**RAID Steps:**
+1. Ensure that the motherboard ports that you want to use are enabled.  
+2. Ensure that you have RAID drivers for the hard drives used in the RAID.  
+3. Physically install and cable the hard drives.  
+4. Enter BIOS/UEFI and enable RAID.  
+5. Configure RAID in BIOS/UEFI or through a special key sequence to enter the RAID BIOS configuration.  
+6. Install Windows on a RAID, using the Custom (Advanced) Installation option.  
+
+**Do you think adding more platters to a hard drive increases or decreases its mean time between failures (MBTF)?**  
+I think it would decrease the MBTF, because adding more increases the bigger chance of it failing. The more strain on the hard drive depreciates its life.  
+**Have you used cloud storage in the past? Do you prefer local or cloud storage of your data? Explain your answer.**  
+I personally like local storage, because you can back it up on as many flash drives as you want. With the cloud, theres always the risk of losing it if you forgot your password, or the servers fail.

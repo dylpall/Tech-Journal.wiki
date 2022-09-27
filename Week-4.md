@@ -1,4 +1,4 @@
-### Introduction to Memory  
+## Introduction to Memory  
 The  main  purpose  of  a  computer  system  is  to  execute  programs.  
 * Main memory is usually too small to store all needed programs and data permanently.  
 * Main  memory  is  a  volatile  storage  device  that  loses  its  contents  when  power  is turned off or lost.  
@@ -16,14 +16,14 @@ Disks provide the structure of secondary storage coming in multi-platter disk pa
 * A sector is the smallest data section that can be read/written to on a block device.  
 
 **Disk Bandwidth** - the total number of bytes transferred, divided by the total time between the first request for service and the completion of the last transfer.
-### Disk Space
+# Disk Space
 Disks have a set block size and their file system allocates disk space by each block. Allocating disk space by the block will always result in some internal fragmentation. Generally, larger blocks result in more fragmentation and smaller blocks means more disk work. Files must be allocated by portions of disk space for storage. There are two main problems:
 * Efficient utilization of disk space.
 * Speed of access to files.  
 
 **There are 3 common methods: chained (linked), contiguous, and indexed.**
 
-## Calculating Access Time
+# Calculating Access Time
 **Seek Time** - Time taken to move the read/write head to required track or cylinder, including start-up and settle-down times. Average seek times is about 5-10ms.  
 **Latency Time** - time taken for the disk to spin around so that the required sector is under the head. Hard disks rotate at an average speed of 5,400-10,000+ RPM (rotations per minute). If a disk has an average RPM of 10,000, it's average revolution is around 6ms.
 **Transfer Time** - the time it takes to transfer the data from disk to main memory.

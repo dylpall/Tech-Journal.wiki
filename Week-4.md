@@ -118,6 +118,8 @@ Fault tolerance is the ability to continue functioning after a hardware or softw
 5. Configure RAID in BIOS/UEFI or through a special key sequence to enter the RAID BIOS configuration.  
 6. Install Windows on a RAID, using the Custom (Advanced) Installation option.  
 
+***
+
 **Do you think adding more platters to a hard drive increases or decreases its mean time between failures (MBTF)?**  
 I think it would decrease the MBTF, because adding more increases the bigger chance of it failing. The more strain on the hard drive depreciates its life.  
 **Have you used cloud storage in the past? Do you prefer local or cloud storage of your data? Explain your answer.**  

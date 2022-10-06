@@ -1,6 +1,6 @@
 Assignment: Week 6 - PC Purchase
 **1. Briefly describe the activities you perform frequently on your computer that is important for having a fast and functional system.  The description should be relevant to respond below.**  
-I need a fast processor and a good amount of memory. I need to be able to load up a lot of applications without my computer freezing up. I also do a good amount of gaming meaning I would want a good graphics card.
+I need a fast processor and a good amount of memory. I need to be able to load up a lot of applications without my computer freezing up. I also do a good amount of gaming meaning I would want a good graphics card.  
 
 2. Complete the table below with your quote.
 

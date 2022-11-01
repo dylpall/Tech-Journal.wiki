@@ -28,6 +28,8 @@ To troubleshoot a network, one step is to count the number of impacted devices. 
 
 **Ping** - The ping command can be used to check connectivity around the network, you can also suspect no connectivity or intermittent connectivity. The ping command can be used to determine whether the network path is available, if there are delays along the path, and whether the remote network device is reachable. Ping sends a packet to an IP destination that you can determine and then reply is sent back from the destination device if it all works fine.  
 
+***
+
 **How would you classify Champlain's network (for example, is it a PAN, LAN, or WAN)?**  
 I would say Champlain's network classifies as a LAN network. The area is small and the network is spread throughout all the buildings.  
 

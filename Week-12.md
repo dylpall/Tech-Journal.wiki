@@ -97,6 +97,8 @@ Here are some tips to ensure that your operating system and data is protected:
 ### Backups
 Making a backup of the operating system and data is one preventive maintenance step for hard drives that is frequently ignored. The majority of people are unaware that the data stored on any computer is its most crucial component. Hardware can be replaced, but not data. Back up your data routinely. Have a maintenance schedule that you advise users to follow. While regular data is often protected by a monthly backup, important data should be backed up daily or frequently. The frequency of backups depends on the sensitivity and significance of the data.
 
+***
+
 **Why would a door lock be problematic to maintain for Skiff 100? Which three physical security controls would you recommend be implemented to protect Skiff 100 if the card access that you currently have was not an option?**
 A door lock would be a problem because there are so many people that need to access Skiff 100. Meaning, Champlain would have to issue a key to all those people, instead why not just make a keycard so it's easier to get in. If someone lost their key then Champlain would have to rekey the lock and give a new key to every person. With a keycard they can just deactivate the old keycard and give them a new one.  
 **Which form of multifactor authentication could be implemented on Skiff 100 computers to prevent someone from being able to login if they stole credentials? Why did you choose those options?** A keycard with access only to people who are in a certain major. If you are not majoring in something remotely close then why would you need to access Skiff 100?

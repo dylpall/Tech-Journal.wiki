@@ -1,1 +1,2 @@
-Welcome to the Tech-Journal wiki!
+Welcome to Dylan's Tech Journal
+

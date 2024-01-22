@@ -1,6 +1,9 @@
 Welcome to Dylan's Tech Journal!
 
 [SYS140](https://github.com/dylpall/Tech-Journal/wiki/SYS140)  
+
 [NET150](https://github.com/dylpall/Tech-Journal/wiki/NET-150)  
+
 [SYS255](https://github.com/dylpall/Tech-Journal/wiki/SYS-255)  
+
 [SYS265](https://github.com/dylpall/Tech-Journal/wiki/SYS-265)  

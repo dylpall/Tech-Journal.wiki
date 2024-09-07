@@ -10,4 +10,4 @@ Welcome to Dylan's Tech Journal!
 
 [SEC260](https://github.com/dylpall/Tech-Journal/wiki/SEC-260)
 
-[SYS3
+[SYS320](https://github.com/dylpall/Tech-Journal/wiki/SYS-320)

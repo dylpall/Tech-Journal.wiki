@@ -16,4 +16,4 @@ Welcome to Dylan's Tech Journal!
 
 [SEC350](https://github.com/dylpall/Tech-Journal/wiki/SEC-350)
 
-[SYS360]((https://github.com/dylpall/Tech-Journal/wiki/SYS-360)
+[SYS360](https://github.com/dylpall/Tech-Journal/wiki/SYS-360)

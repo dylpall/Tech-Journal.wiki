@@ -5,7 +5,7 @@ rw01 is a Linux system based upon xubuntu that will be used to test firewall def
 ```
 # adduser dylan
 # passwd dylan 
-# usermod -aG sudo dylan`  
+# usermod -aG sudo dylan
 # hostnamectl set-hostname rw01-dylan
 ```
 
@@ -73,7 +73,7 @@ Make sure you have successful ping:
 Web01 is a CentOS Web Server that should be placed on the DMZ Network with the IP Address of 172.16.50.3/29. Ensure web01’s network adapter is on the SEC350-DMZ Network.
 
 **Set the IP address and hostname**  
-`# nmtui`
+`# nmtui`  
 <img width="682" alt="Screenshot 2025-01-22 at 4 50 26 PM" src="https://github.com/user-attachments/assets/5c785cf7-65b4-4470-aec1-8f0253aed176" />
 
 **Add a sudo user**
@@ -105,12 +105,12 @@ Tell fw01 to forward DNS requests from the DMZ interface.
 # commit
 # save
 ```
-Now you sould be able to ping by hostname.
+Now you sould be able to ping by hostname.  
 `# ping -c1 google.com`
 
 ## Configure log01
 Configure log01 with an IP address ending in `.5`. **Make sure log01 is on the DMZ network as well.**  
-`# nmtui`
+`# nmtui`  
 <img width="688" alt="Screenshot 2025-01-22 at 5 03 00 PM" src="https://github.com/user-attachments/assets/088ca4e8-7478-4442-812d-c634d1691152" />
 
 ## Configure httpd on web01
@@ -131,7 +131,7 @@ Figure out how to add either the ports (80,443 TCP) or services (http, https) re
 ```
 
 ## Testing httpd on web01 from rw01
-w01's default gateway is 10.0.17.2, we need to tell it that any address in your DMZ should route via your firewall’s WAN interface. We do this with a static route on rw01. Remember, your IP address will not be the same as the following illustration, so refer to your WAN assignment. In this case, we are saying that anything addressed to the 172.16.50.0/29 network will go through the 10.0.17.1XX router.
+w01's default gateway is 10.0.17.2, we need to tell it that any address in your DMZ should route via your firewall’s WAN interface. We do this with a static route on rw01. Remember, your IP address will not be the same as the following illustration, so refer to your WAN assignment. In this case, we are saying that anything addressed to the 172.16.50.0/29 network will go through the 10.0.17.1XX router.  
 <img width="626" alt="Screenshot 2025-01-22 at 5 05 59 PM" src="https://github.com/user-attachments/assets/be4430d9-20a9-41eb-8c14-3ee938036389" />  
 Make sure to restart your network through the gui or from a privileged terminal command.  
 
@@ -149,5 +149,5 @@ Check to see if rsyslog is listening appropriately to these ports
 `# sudo netstat -tupan | grep 514`
 
 ## Configure rsyslog client on web01
-Create the following file: /etc/rsyslog.d/sec350.conf and restart rsyslog on web01
+Create the following file: /etc/rsyslog.d/sec350.conf and restart rsyslog on web01  
 <img width="619" alt="Screenshot 2025-01-22 at 5 09 40 PM" src="https://github.com/user-attachments/assets/fa2f66f3-49ad-42d6-832c-5460489bc100" />

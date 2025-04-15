@@ -36,4 +36,5 @@ save
 
 ## Step 4. Install and Configure WireGuard on traveler
 ### 4.1 Download wireguard
-- You can do this by going to https://www.wireguard.com/install/
+You can do this by going to https://www.wireguard.com/install/  
+### 4.2 Create empty tunnel

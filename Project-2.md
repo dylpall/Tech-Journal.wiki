@@ -78,5 +78,12 @@ You can do this by going to https://www.wireguard.com/install/
 
 ## Step 4. Test Connection
 Make sure VPN is active!  
-<img width="359" alt="Screenshot 2025-04-17 at 5 13 43 PM" src="https://github.com/user-attachments/assets/2561c9d2-b0e2-4f3d-8ce9-ed71afb35a96" />
+You should be able to ping both the WireGuard IP and gateway(10.0.1.1 & 10.0.17.139).  
+You should see sent and received packets.  
+<img width="359" alt="Screenshot 2025-04-17 at 5 13 43 PM" src="https://github.com/user-attachments/assets/2561c9d2-b0e2-4f3d-8ce9-ed71afb35a96" />  
+  
+Plug in mgmt02 IP and click connect.  
+![image](https://github.com/user-attachments/assets/a55125c3-fe0e-44b0-86d9-7f03dfe939a4)  
 
+If it all goes well you should be able to login!  
+![image](https://github.com/user-attachments/assets/71c8f91e-c928-427f-9c4a-9072a10229a0)

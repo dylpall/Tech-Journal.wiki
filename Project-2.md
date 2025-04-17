@@ -1,5 +1,8 @@
 The goal of this project is to provide remote system administrators access to RDP to MGMT02 from traveler. We had the option to choose any VPN solution to accomplish this goal. For this project I chose WireGuard as after some research it seemed the best fit.
 
+## Pre-lab
+Make sure RDP is enable on both mgmt02 AND traveler or else it will not work!
+
 # Steps:
 ## 1. Create keys on edge01
 `wg genkey | tee privatekey | wg pubkey > publickey`  

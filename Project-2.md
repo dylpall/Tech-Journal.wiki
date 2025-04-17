@@ -63,3 +63,20 @@ set firewall name LAN-to-MGMT source address 10.0.1.2
 ### 3.1 Download wireguard
 You can do this by going to https://www.wireguard.com/install/  
 ### 3.2 Create empty tunnel
+<img width="358" alt="Screenshot 2025-04-17 at 5 03 03 PM" src="https://github.com/user-attachments/assets/88f0ce1b-5db5-4985-bb9d-bcbdf81f125d" />  
+
+**Setup tunnel like below:**  
+[Interface]  
+**PrivateKey** = 'Traveler Private Key'  
+**ListenPort** = 51820  
+**Address** = 10.0.1.2/32  
+
+[Peer]  
+**PublicKey** = 'Edge01 Public Key'  
+**AllowedIPs** = 10.0.1.1/32, 172.16.200.0/28  
+**Endpoint** = 10.0.17.139:51820  
+
+## Step 4. Test Connection
+Make sure VPN is active!  
+<img width="359" alt="Screenshot 2025-04-17 at 5 13 43 PM" src="https://github.com/user-attachments/assets/2561c9d2-b0e2-4f3d-8ce9-ed71afb35a96" />
+

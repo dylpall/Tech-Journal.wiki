@@ -1,40 +1,65 @@
 The goal of this project is to provide remote system administrators access to RDP to MGMT02 from traveler. We had the option to choose any VPN solution to accomplish this goal. For this project I chose WireGuard as after some research it seemed the best fit.
 
 # Steps:
-## 1. Install WireGuard on edge01
-`sudo apt-get install wireguard-tools`
-
-## 2. Create keys on edge01
+## 1. Create keys on edge01
 `wg genkey | tee privatekey | wg pubkey > publickey`  
-**Save the keys it creates as you will need them later on!**
+**Save the keys it creates as you will need them later on!**  
+**You cannot run these commands in config, you must exit out first.**
 
-## 3. Config WireGuard on edge01
-### 3.1 Config Interfaces
+## 2. Config WireGuard on edge01
+### 2.1 Config Interfaces
 ```
 configure
-set interfaces wireguard wg0 address '10.0.99.1/24'
-set interfaces wireguard wg0 listen-port '51820'
-set interfaces wireguard wg0 private-key '<Edge01 Private Key>'
+set interfaces wireguard wg0 address '10.0.1.1/24'
+set interfaces wireguard wg0 description 'VPN'
+set interfaces wireguard wg0 
+set interfaces wireguard wg0 port 51820
+set interfaces wireguard wg0 private-key <Edge01 Private Key>
 commit
 save
 ```
-### 3.2 Add Peers
+### 2.2 Add Peers
 ```
-set interfaces wireguard wg0 peer <Traveler01 Public Key> allowed-ips '10.0.99.2/32'
-set interfaces wireguard wg0 peer <Traveler01 Public Key>
+set interfaces wireguard wg0 peer dylan address 10.0.1.1/24
+set interfaces wireguard wg0 peer dylan allowed-ips 10.0.1.2/32
+set interfaces wireguard wg0 peer port 51820
+set interfaces wireguard wg0 peer public-key <Traveler01 Public Key>
 ```
-### 3.3 Create firewall rules
+## Step 3 Create firewall rules
+**You must create 2 new firewall rules on edge01 to allow VPN into LAN and vise versa.**
+### edge01
 ```
-set firewall name LAN-to-VPN rule 10 action 'accept'
-set firewall name LAN-to-VPN rule 10 description 'Allow WireGuard'
-set firewall name LAN-to-VPN rule 10 destination address 172.16.200.11
-set firewall name LAN-to-VPN rule 10 destination port '51820'
-set firewall name LAN-to-VPN rule 10 protocol 'tcp'
+set firewall name VPN-to-LAN default-action drop
+set firewall name VPN-to-LAN enable-default-log
+set firewall name VPN-to-LAN rule 10 action 'accept'
+set firewall name VPN-to-LAN rule 10 description 'Allow WireGuard'
+set firewall name VPN-to-LAN rule 10 destination address 172.16.200.11
+set firewall name VPN-to-LAN rule 10 source address 10.0.1.2/32
+set zone-policy zone LAN from VPN firewall name VPN-to-LAN
 commit
 save
 ```
 
-## Step 4. Install and Configure WireGuard on traveler
-### 4.1 Download wireguard
+```
+set firewall name LAN-to-VPN default-action drop
+set firewall name LAN-to-VPN enable-default-log
+set firewall name LAN-to-VPN rule 10 action accept
+set firewall name LAN-to-VPN rule 10 state established enable
+set zone-policy zone VPN from LAN firewall name LAN-to-VPN
+commit
+save
+```
+
+### fw-mgmt
+```
+set firewall name LAN-to-MGMT rule 15 action accept
+set firewall name LAN-to-MGMT rule 15 destination address 172.16.200.11
+set firewall name LAN-to-MGMT rule 15 destination port 3389
+set firewall name LAN-to-MGMT protocol tcp
+set firewall name LAN-to-MGMT source address 10.0.1.2
+```
+
+## Step 3. Install and Configure WireGuard on traveler
+### 3.1 Download wireguard
 You can do this by going to https://www.wireguard.com/install/  
-### 4.2 Create empty tunnel
+### 3.2 Create empty tunnel

@@ -48,6 +48,7 @@ set firewall name LAN-to-VPN default-action drop
 set firewall name LAN-to-VPN enable-default-log
 set firewall name LAN-to-VPN rule 10 action accept
 set firewall name LAN-to-VPN rule 10 state established enable
+set zone-policy zone VPN interface wg0
 set zone-policy zone VPN from LAN firewall name LAN-to-VPN
 commit
 save
